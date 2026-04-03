@@ -61,8 +61,4 @@ python experiments/linear_probe.py --csv HAM10000_metadata.csv --img-dirs HAM100
 - BioMedCLIP backbone used
 - Image encoder is frozen in all stages
 - Temperature scaling is used in Stage 2 and Stage 3
-- This repo is a cleaned GitHub-ready scaffold extracted from notebook-based experiments
 
-## License
-
-MIT License
